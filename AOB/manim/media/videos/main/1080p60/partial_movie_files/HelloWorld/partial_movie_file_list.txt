@@ -1,0 +1,3 @@
+# This file records the segment order used by Manim.
+file 'file:/home/petrov/Desktop/main/prog/python/Python-beginner-CLI-projects/AOB/manim/media/videos/main/1080p60/partial_movie_files/HelloWorld/ec4a37fabe4dfe27bcd6b0afd51ba3582cc4fc0f6b246a655c31a27586f32767.mp4'
+file 'file:/home/petrov/Desktop/main/prog/python/Python-beginner-CLI-projects/AOB/manim/media/videos/main/1080p60/partial_movie_files/HelloWorld/922a9535706ee2b91c63d134fc2ec43e2106a12664d8fed5c1168b735ee6b7e4.mp4'
