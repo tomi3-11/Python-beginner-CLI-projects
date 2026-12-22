@@ -23,7 +23,7 @@ class PriorityQueue:
     def peek(self):
         if self.is_empty():
             raise IndexError('peek from an empty priority queue')
-        return self.queue[0][-1]
+        return self._queue[0][-1]
 
 # Usage Example
 pq = PriorityQueue()
